@@ -1,0 +1,18 @@
+# What is missing from synthetic night?
+
+**Team 26, SessionFusion**  
+[Qisheng Zhou](https://github.com/Jaasssoooonnnnn) and [Baosheng Jin](https://github.com/Eric-Jinbaosheng), NYU Computer Vision, Fall 2026
+
+Can a model trained with night views generated from daytime photos recognize a location after dark? We studied five Oxford Day-and-Night sites using MegaLoc. We measured how easily the model matched each type of query and how each type of training data affected retrieval at a new site.
+
+## Project history
+
+The team began work on November 2, 2026. After the original Git history was lost, Baosheng Jin imported the surviving files on December 21, 2026. The [project timeline](#project-timeline) lists the author the team identified for each batch.
+
+## Project timeline
+
+The team recalls alternating every two days, starting with Qisheng Zhou. The dates below follow that schedule. Both Git timestamps use noon Eastern on each listed date because the original times and exact changes were lost. Baosheng Jin imported all 20 batches on December 21, 2026.
+
+| Batch | Recalled date | Author | Topic |
+| ---: | --- | --- | --- |
+| 01 | 2026-11-02 | <a href="https://github.com/Jaasssoooonnnnn"><img src="https://avatars.githubusercontent.com/u/176039635?v=4&amp;s=48" alt="Qisheng Zhou" width="24" height="24"></a> [Qisheng Zhou](https://github.com/Jaasssoooonnnnn) | Recover the research proposal and project scope |
