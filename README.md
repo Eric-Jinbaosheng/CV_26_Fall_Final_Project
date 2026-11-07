@@ -17,3 +17,4 @@ The team recalls alternating every two days, starting with Qisheng Zhou. The dat
 | ---: | --- | --- | --- |
 | 01 | 2026-11-02 | <a href="https://github.com/Jaasssoooonnnnn"><img src="https://avatars.githubusercontent.com/u/176039635?v=4&amp;s=48" alt="Qisheng Zhou" width="24" height="24"></a> [Qisheng Zhou](https://github.com/Jaasssoooonnnnn) | Recover the research proposal and project scope |
 | 02 | 2026-11-04 | <a href="https://github.com/Eric-Jinbaosheng"><img src="https://avatars.githubusercontent.com/u/184507527?v=4&amp;s=48" alt="Baosheng Jin" width="24" height="24"></a> [Baosheng Jin](https://github.com/Eric-Jinbaosheng) | Load Oxford image lists and camera poses |
+| 03 | 2026-11-06 | <a href="https://github.com/Jaasssoooonnnnn"><img src="https://avatars.githubusercontent.com/u/176039635?v=4&amp;s=48" alt="Qisheng Zhou" width="24" height="24"></a> [Qisheng Zhou](https://github.com/Jaasssoooonnnnn) | Pair night queries with nearby daytime views |
