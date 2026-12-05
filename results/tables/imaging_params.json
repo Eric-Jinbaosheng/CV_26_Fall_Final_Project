@@ -1,0 +1,26 @@
+{
+  "day": {
+    "exposure": 0.05,
+    "shot": 0.001,
+    "read": 0.001,
+    "jpeg_q": 75
+  },
+  "cyclegan": {
+    "exposure": 0.05,
+    "shot": 0.0003,
+    "read": 0.001,
+    "jpeg_q": 75
+  },
+  "ip2p": {
+    "exposure": 0.3,
+    "shot": 0.0003,
+    "read": 0.003,
+    "jpeg_q": 75
+  },
+  "turbo": {
+    "exposure": 0.5,
+    "shot": 0.001,
+    "read": 0.001,
+    "jpeg_q": 75
+  }
+}
