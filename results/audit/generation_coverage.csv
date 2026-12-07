@@ -1,0 +1,11 @@
+generator,site,unique_sources,already_present_before_logged_run,queued_in_logged_run,readable_final_files,tracebacks_in_whole_log,source_log
+cyclegan,hb-allen-centre,146,0,146,146,0,logs/gen_cyclegan_q.log
+cyclegan,oxford-robotics-institute,707,0,707,707,0,logs/gen_cyclegan_q.log
+cyclegan,observatory-quarter,525,0,525,525,0,logs/gen_cyclegan_q.log
+cyclegan,keble-college,600,0,600,600,0,logs/gen_cyclegan_q.log
+cyclegan,bodleian-library,836,0,836,836,0,logs/gen_cyclegan_q.log
+ip2p,hb-allen-centre,146,0,146,146,0,logs/gen_ip2p_q.log
+ip2p,oxford-robotics-institute,707,0,707,707,0,logs/gen_ip2p_q.log
+ip2p,observatory-quarter,525,0,525,525,0,logs/gen_ip2p_q.log
+ip2p,keble-college,600,0,600,600,0,logs/gen_ip2p_q.log
+ip2p,bodleian-library,836,7,829,836,0,logs/gen_ip2p_q.log

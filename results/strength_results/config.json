@@ -1,0 +1,61 @@
+{
+  "noise_sd_multipliers": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "blur_lengths_px_at_1408": [
+    4.0,
+    8.0,
+    16.0
+  ],
+  "baseline": "original decoded synthetic image, exposure 1, no second JPEG encoding",
+  "noise_model": "independent Gaussian samples in linear RGB; sigma = multiplier * H/1408 * sqrt(shot * I + read^2)",
+  "calibration": {
+    "cyclegan": {
+      "shot": 0.0003,
+      "read": 0.001
+    },
+    "ip2p": {
+      "shot": 0.0003,
+      "read": 0.003
+    }
+  },
+  "blur_model": "linear-light motion kernel from degrade.motion_kernel; reflected borders; angle is the first uniform draw in [0,180) for the source",
+  "seed": "first eight SHA-256 bytes of site/twin, little endian; NumPy PCG64; identical noise field for all strengths and same direction across strengths/generators",
+  "unit": "R@k in percent; pooled by eligible pair; baseline IDs and masks from B2 job 25836838",
+  "model": "pretrained MegaLoc; snapshot a0f34722c4297ff787e022433799250180860af7; float16 stored descriptors converted to float32 for scoring",
+  "slurm": "25866611",
+  "effective_job_ids": [
+    "25864808",
+    "25864808",
+    "25865344",
+    "25865344",
+    "25866702",
+    "25866702",
+    "25866610",
+    "25866610",
+    "25866459",
+    "25866459"
+  ],
+  "aggregation": "pooled over 2,596 pairs. 10,000 paired bootstrap replicates, resampling 56 night recordings within site, RNG seed 0.",
+  "source_hashes": {
+    "original_run/results-25836838/pair_eligibility.csv": "8a1ab14dc2a5ed88660efb8095fccb92a1bb6081bad43468d84178fe2c3ae3ae",
+    "original_run/results-25836838/baseline_metrics.csv": "2e602959f0dfabda5d993479a14c3ac4147955eecdc5eb0e64032ee7a58a437b",
+    "original_run/results-25836838/config.json": "6a5c273d6d8fe34837156e87e10ee3d001bc6475788919e4af541bb8c66a898d",
+    "original_run/evaluate_b2.py": "aedb2770e8ddc4d401bfb50a6ca362e411abc854fbb1935a5a4c26f7a99ee615",
+    "code/degrade.py": "c491345690732984353e6522fc5819dc50d6305aaff140eac4c7f437617e046e",
+    "code/megaloc_model.py": "e3a66ae823abbbbc5e7975c649419a33036400eaa9fa5a955dd97eaa37f46c75",
+    "original_run/common.py": "b5ec3cf1b7b79ed9c9f599f8a72c11e2e2dbdeeaa4ed682295de472b6b55edc8",
+    "original_run/sweep_v2.py": "fdd0c5a88c82a8d171cea5e68337d15c8916668f01a1b6634d7f4d76fbf5d8b4",
+    "original_run/summarize.py": "745d0b132c1ea98b80dbba5fe0528690657e866ee53faaefcc952cd63e79fab0",
+    "cpu_blocks.py": "83c83241ce0c50182fda49de6aba7be8b25bca2b92404bcb0821fb555ae2fb17",
+    "cpu_blocks.sbatch": "fff061a334e39820d383ba6f75843576ef9a46b0782d08e2eee3480e93ad90f7",
+    "sweep_v2.sbatch": "91967333b204a508c1dd41ef53c36a1dba9f4bb8d4d4342719782437a22c0511",
+    "summary.sbatch": "66f424c242cf7f94b5c159aabd3b3a9bc383d653d42c0153472b19afac8b1185",
+    "finish.py": "cfc88678875124d98c114dc23a13469bf6a3352fbcd61f7e3da0d82183e4f397"
+  },
+  "compute": "FP32 inference, ImageNet normalization, hloc resize_max 1024 with OpenCV area interpolation on float32 RGB, float16 descriptor storage. Site/generator-specific CPU and GPU source counts are in clean_validation.csv.",
+  "cpu_sources_across_generators": 288,
+  "gpu_sources_across_generators": 4818
+}
