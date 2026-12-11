@@ -5,13 +5,54 @@
 
 Can a model trained with night views generated from daytime photos recognize a location after dark? We studied five Oxford Day-and-Night sites using MegaLoc. We measured how easily the model matched each type of query and how each type of training data affected retrieval at a new site.
 
-## Project history
+## Reproduce the presentation results
 
-The team began work on November 2, 2026. After the original Git history was lost, Baosheng Jin imported the surviving files on December 21, 2026. The [project timeline](#project-timeline) lists the author the team identified for each batch.
+From the repository root, run the following command with Python 3.11 or newer. It uses the standard library and the archived CSVs.
 
-## Project timeline
+```sh
+python3 analysis/presentation_results.py
+```
 
-The team recalls alternating every two days, starting with Qisheng Zhou. The dates below follow that schedule. Both Git timestamps use noon Eastern on each listed date because the original times and exact changes were lost. Baosheng Jin imported all 20 batches on December 21, 2026.
+The script checks the matched sample and the full set of 135 site, seed and training-condition combinations used in the [three-slide presentation](docs/Team_26.pptx).
+
+### Fixed-model retrieval
+
+For each real night query, we selected a daytime source with a similar camera pose. All query variants searched the same daytime gallery after excluding that source recording and identical copies. A first result counted as correct within 5 m and 30 degrees of the relevant camera pose. We retained the 2,596 pairs with a valid match for both poses.
+
+| Night query | Recall@1 |
+| --- | ---: |
+| Real | 37.60% |
+| CycleGAN | 49.00% |
+| Qwen-Image-2.1 | 69.80% |
+| CycleGAN-Turbo | 74.11% |
+| InstructPix2Pix | 79.58% |
+
+For Qwen, cumulative exposure, noise and motion blur reduced recall from 69.80% to 58.09%. The largest step was the addition of noise, a drop of 6.32 percentage points. The [independent strength sweep](results/strength_results/report.md) varies one factor at a time for CycleGAN and InstructPix2Pix.
+
+### Training for retrieval at a new site
+
+We held out one site at a time, fine-tuned on the other four and tested on real night photos. These figures average all five held-out sites and three seeds equally. Training on real nights reached 54.89%.
+
+| Synthetic training images | Original | With camera effects | Gain in percentage points |
+| --- | ---: | ---: | ---: |
+| CycleGAN | 48.28% | 52.25% | 3.97 |
+| CycleGAN-Turbo | 49.18% | 52.05% | 2.87 |
+| InstructPix2Pix | 44.61% | 46.20% | 1.59 |
+| Qwen-Image-2.1 | 44.16% | 48.55% | 4.39 |
+
+The gap to the best synthetic result fell from 5.71 points for original Turbo to 2.64 points for CycleGAN with camera effects. InstructPix2Pix produced the easiest queries, while CycleGAN with camera effects gave the highest mean recall among the synthetic training conditions. The [Aria comparison](results/aria/report.md) uses two matched seeds.
+
+## Project files
+
+- [Research proposal](docs/proposal.md) describes the original hypotheses.
+- [Source scripts](code/) cover camera poses, day and night pairing, image transformations, the Qwen client, feature extraction and reporting.
+- [Analysis](analysis/) includes matched-gallery scoring, paired comparisons, viewpoint groups, strength sweeps, case selection and fine-tuning summaries.
+- [Data audit](results/audit/report.md) and [retrieval cases](results/figures/) document the sample and individual successes and failures.
+- [Results tables](results/tables/) include pair eligibility, one-based synthetic ranks, the real-night baseline and held-out site and seed results.
+
+The full image pipeline requires Oxford Day-and-Night data under `data/odn/aria`, precomputed features, generated images, calibration files and model weights. The local archive covers evaluation and selected generation scripts. The original general generator, MegaLoc training entry point and full cluster environment still need to be recovered. The scripts use repository-relative paths. The raw dataset, model weights and cluster caches are kept outside Git.
+
+## Project timeline (reconstructed)
 
 | Batch | Recalled date | Author | Topic |
 | ---: | --- | --- | --- |
@@ -34,3 +75,4 @@ The team recalls alternating every two days, starting with Qisheng Zhou. The dat
 | 17 | 2026-12-04 | <a href="https://github.com/Jaasssoooonnnnn"><img src="https://avatars.githubusercontent.com/u/176039635?v=4&amp;s=48" alt="Qisheng Zhou" width="24" height="24"></a> [Qisheng Zhou](https://github.com/Jaasssoooonnnnn) | Audit source coverage and calibrated camera settings |
 | 18 | 2026-12-06 | <a href="https://github.com/Eric-Jinbaosheng"><img src="https://avatars.githubusercontent.com/u/184507527?v=4&amp;s=48" alt="Baosheng Jin" width="24" height="24"></a> [Baosheng Jin](https://github.com/Eric-Jinbaosheng) | Import Oxford evaluation tables, plots and case studies |
 | 19 | 2026-12-08 | <a href="https://github.com/Jaasssoooonnnnn"><img src="https://avatars.githubusercontent.com/u/176039635?v=4&amp;s=48" alt="Qisheng Zhou" width="24" height="24"></a> [Qisheng Zhou](https://github.com/Jaasssoooonnnnn) | Recover the Qwen image-editing client |
+| 20 | 2026-12-10 | <a href="https://github.com/Eric-Jinbaosheng"><img src="https://avatars.githubusercontent.com/u/184507527?v=4&amp;s=48" alt="Baosheng Jin" width="24" height="24"></a> [Baosheng Jin](https://github.com/Eric-Jinbaosheng) | Compare four generators and archive the class presentation |
