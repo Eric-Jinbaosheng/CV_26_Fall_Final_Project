@@ -5,6 +5,19 @@
 
 Can a model trained with night views generated from daytime photos recognize a location after dark? We studied five Oxford Day-and-Night sites using MegaLoc. We measured how easily the model matched each type of query and how each type of training data affected retrieval at a new site.
 
+## Reproduce the final report
+
+From the repository root, use Python 3.11 or later in a fresh environment. The offline check needs only NumPy and the files in this repository.
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 pipeline/rebuild_all.py
+```
+
+The script uses saved rankings and experiment records to check 2,596 matched queries, 36,344 perturbation ranks and 190 fine-tuning runs. It verifies 10 CSVs and two LaTeX plot files against [the expected outputs](expected/) and writes new files to `recomputed/`.
+
+The two commands printed in the report also work from this directory. See [the replication guide](REPLICATE.md) for the inputs to each figure and table, and [the pipeline guide](pipeline/README.md) for scoring from cached features and inspecting the training grid. Training from scratch needs additional scripts, Oxford data, calibration files and weights.
+
 ## Reproduce the presentation results
 
 From the repository root, run the following command with Python 3.11 or newer. It uses the standard library and the archived CSVs.
@@ -52,9 +65,11 @@ The gap to the best synthetic result fell from 5.71 points for original Turbo to
 
 The full image pipeline requires Oxford Day-and-Night data under `data/odn/aria`, precomputed features, generated images, calibration files and model weights. The local archive covers evaluation and selected generation scripts. The original general generator, MegaLoc training entry point and full cluster environment still need to be recovered. The scripts use repository-relative paths. The raw dataset, model weights and cluster caches are kept outside Git.
 
-## Project timeline (reconstructed)
+## Project timeline
 
-| Batch | Recalled date | Author | Topic |
+The following 20 commits were reconstructed from team records.
+
+| Batch | Date | Author | Topic |
 | ---: | --- | --- | --- |
 | 01 | 2026-11-02 | <a href="https://github.com/Jaasssoooonnnnn"><img src="https://avatars.githubusercontent.com/u/176039635?v=4&amp;s=48" alt="Qisheng Zhou" width="24" height="24"></a> [Qisheng Zhou](https://github.com/Jaasssoooonnnnn) | Recover the research proposal and project scope |
 | 02 | 2026-11-04 | <a href="https://github.com/Eric-Jinbaosheng"><img src="https://avatars.githubusercontent.com/u/184507527?v=4&amp;s=48" alt="Baosheng Jin" width="24" height="24"></a> [Baosheng Jin](https://github.com/Eric-Jinbaosheng) | Load Oxford image lists and camera poses |

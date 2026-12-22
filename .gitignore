@@ -22,3 +22,4 @@ __pycache__/
 /analysis/strength/strength_results/
 /analysis/strength/*.zip
 /results/b4/preview.png
+/recomputed/

@@ -1,0 +1,3612 @@
+[
+  {
+    "test_site": "bodleian-library",
+    "arm": "real",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 41.8295543393276,
+      "R@5": 64.30805316653635,
+      "R@10": 72.12666145426114
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "real",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 40.93041438623925,
+      "R@5": 62.50977326035966,
+      "R@10": 71.11024237685693
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "real",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 40.852228303362004,
+      "R@5": 63.79984362783424,
+      "R@10": 71.38389366692729
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "real",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 68.2051282051282,
+      "R@5": 86.92307692307692,
+      "R@10": 90.51282051282051
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "real",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 71.02564102564102,
+      "R@5": 88.2051282051282,
+      "R@10": 91.7948717948718
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "real",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 67.6923076923077,
+      "R@5": 86.41025641025641,
+      "R@10": 90.76923076923077
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "real",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 20.87447108603667,
+      "R@5": 35.75458392101552,
+      "R@10": 43.58251057827927
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "real",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 21.156558533145276,
+      "R@5": 36.88293370944993,
+      "R@10": 44.00564174894217
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "real",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 22.002820874471084,
+      "R@5": 36.81241184767278,
+      "R@10": 43.86459802538787
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "real",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 64.93392070484582,
+      "R@5": 84.58149779735683,
+      "R@10": 89.77973568281938
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "real",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 65.1101321585903,
+      "R@5": 84.31718061674009,
+      "R@10": 88.98678414096916
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "real",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 64.49339207048457,
+      "R@5": 83.25991189427313,
+      "R@10": 88.63436123348018
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "real",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 78.49898580121703,
+      "R@5": 89.95943204868155,
+      "R@10": 92.19066937119675
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "real",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 78.70182555780933,
+      "R@5": 89.55375253549695,
+      "R@10": 92.2920892494929
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "real",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.97768762677485,
+      "R@5": 89.14807302231237,
+      "R@10": 92.39350912778905
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "day",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 23.80766223612197,
+      "R@5": 39.91399530883503,
+      "R@10": 47.146207974980456
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "day",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 25.684128225175918,
+      "R@5": 42.37685691946834,
+      "R@10": 49.530883502736515
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "day",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 28.30336200156372,
+      "R@5": 44.83971853010164,
+      "R@10": 52.22830336200156
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "day",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 51.28205128205128,
+      "R@5": 77.17948717948718,
+      "R@10": 83.07692307692308
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "day",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 57.948717948717956,
+      "R@5": 78.97435897435898,
+      "R@10": 82.56410256410255
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "day",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 52.56410256410257,
+      "R@5": 75.38461538461539,
+      "R@10": 81.7948717948718
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "day",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 13.610719322990128,
+      "R@5": 20.944992947813823,
+      "R@10": 25.317348377997178
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "day",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 12.411847672778562,
+      "R@5": 19.957686882933707,
+      "R@10": 24.188998589562765
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "day",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 13.610719322990128,
+      "R@5": 20.59238363892807,
+      "R@10": 23.90691114245416
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "day",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 47.22466960352423,
+      "R@5": 68.89867841409692,
+      "R@10": 75.41850220264317
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "day",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 47.48898678414097,
+      "R@5": 69.16299559471366,
+      "R@10": 75.59471365638767
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "day",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 46.69603524229075,
+      "R@5": 68.54625550660793,
+      "R@10": 74.80176211453744
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "day",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 72.41379310344827,
+      "R@5": 87.2210953346856,
+      "R@10": 89.55375253549695
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "day",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 75.25354969574036,
+      "R@5": 87.0182555780933,
+      "R@10": 90.06085192697769
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "day",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 73.83367139959432,
+      "R@5": 86.81541582150102,
+      "R@10": 90.06085192697769
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 32.32994526974199,
+      "R@5": 52.65832681782643,
+      "R@10": 59.77326035965598
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 32.79906176700547,
+      "R@5": 51.915559030492574,
+      "R@10": 59.147771696637996
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 32.09538702111024,
+      "R@5": 51.72009382329945,
+      "R@10": 59.22595777951525
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 58.46153846153847,
+      "R@5": 80.76923076923077,
+      "R@10": 85.64102564102564
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 59.743589743589745,
+      "R@5": 79.74358974358975,
+      "R@10": 84.61538461538461
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 58.97435897435898,
+      "R@5": 80.0,
+      "R@10": 85.64102564102564
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 16.502115655853313,
+      "R@5": 28.772919605077576,
+      "R@10": 35.75458392101552
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 15.726375176304655,
+      "R@5": 25.599435825105783,
+      "R@10": 31.52327221438646
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 16.361071932299012,
+      "R@5": 28.208744710860366,
+      "R@10": 34.626234132581104
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 57.44493392070484,
+      "R@5": 77.3568281938326,
+      "R@10": 84.31718061674009
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 54.97797356828193,
+      "R@5": 75.33039647577093,
+      "R@10": 82.73127753303964
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 57.09251101321586,
+      "R@5": 77.26872246696036,
+      "R@10": 84.14096916299559
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 77.079107505071,
+      "R@5": 87.72819472616634,
+      "R@10": 90.77079107505071
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.67342799188641,
+      "R@5": 87.93103448275862,
+      "R@10": 91.78498985801217
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 77.99188640973631,
+      "R@5": 88.43813387423936,
+      "R@10": 92.0892494929006
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 36.512900703674745,
+      "R@5": 56.763096168881944,
+      "R@10": 64.6989835809226
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 34.83189992181392,
+      "R@5": 55.355746677091474,
+      "R@10": 62.040656763096166
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 36.31743549648163,
+      "R@5": 56.919468334636434,
+      "R@10": 63.721657544957
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 66.92307692307692,
+      "R@5": 84.35897435897436,
+      "R@10": 88.71794871794872
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 66.92307692307692,
+      "R@5": 84.35897435897436,
+      "R@10": 88.71794871794872
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 67.6923076923077,
+      "R@5": 83.33333333333334,
+      "R@10": 88.46153846153845
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 18.335684062059237,
+      "R@5": 31.45275035260931,
+      "R@10": 38.15232722143865
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 18.829337094499294,
+      "R@5": 30.53596614950635,
+      "R@10": 37.09449929478138
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 18.829337094499294,
+      "R@5": 29.90126939351199,
+      "R@10": 35.19040902679831
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 61.3215859030837,
+      "R@5": 80.0,
+      "R@10": 85.81497797356829
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 60.352422907488986,
+      "R@5": 78.23788546255507,
+      "R@10": 85.46255506607929
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 62.20264317180617,
+      "R@5": 79.55947136563877,
+      "R@10": 84.93392070484582
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "cyclegan",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 78.49898580121703,
+      "R@5": 89.8580121703854,
+      "R@10": 93.00202839756592
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "cyclegan",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 78.3975659229209,
+      "R@5": 89.4523326572008,
+      "R@10": 92.69776876267748
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "cyclegan",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 77.78904665314401,
+      "R@5": 88.94523326572008,
+      "R@10": 91.98782961460446
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "turbo",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 33.893666927286944,
+      "R@5": 52.50195465207194,
+      "R@10": 60.24237685691946
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "turbo",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 32.447224394057855,
+      "R@5": 51.40734949179047,
+      "R@10": 59.10867865519938
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "turbo",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 34.16731821735731,
+      "R@5": 53.90930414386239,
+      "R@10": 61.376075058639564
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "turbo",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 57.948717948717956,
+      "R@5": 82.56410256410255,
+      "R@10": 86.41025641025641
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "turbo",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 64.1025641025641,
+      "R@5": 83.07692307692308,
+      "R@10": 87.6923076923077
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "turbo",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 60.256410256410255,
+      "R@5": 81.7948717948718,
+      "R@10": 86.15384615384616
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "turbo",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 15.162200282087445,
+      "R@5": 26.02256699576869,
+      "R@10": 31.946403385049365
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "turbo",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 15.585331452750353,
+      "R@5": 26.30465444287729,
+      "R@10": 31.805359661495064
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "turbo",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 16.431593794076164,
+      "R@5": 26.234132581100138,
+      "R@10": 31.029619181946405
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "turbo",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 60.176211453744486,
+      "R@5": 79.47136563876653,
+      "R@10": 85.02202643171806
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "turbo",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 58.94273127753304,
+      "R@5": 78.6784140969163,
+      "R@10": 84.14096916299559
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "turbo",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 59.735682819383264,
+      "R@5": 79.55947136563877,
+      "R@10": 85.2863436123348
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "turbo",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 75.5578093306288,
+      "R@5": 88.64097363083164,
+      "R@10": 92.0892494929006
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "turbo",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.26774847870182,
+      "R@5": 89.24949290060852,
+      "R@10": 91.88640973630832
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "turbo",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.97768762677485,
+      "R@5": 89.35091277890467,
+      "R@10": 92.19066937119675
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "turbo",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 38.46755277560594,
+      "R@5": 59.81235340109461,
+      "R@10": 67.39640344018764
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "turbo",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 38.2329945269742,
+      "R@5": 58.483189992181394,
+      "R@10": 66.37998436278343
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "turbo",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 38.42845973416732,
+      "R@5": 59.147771696637996,
+      "R@10": 67.04456606724003
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "turbo",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 62.82051282051282,
+      "R@5": 82.56410256410255,
+      "R@10": 87.17948717948718
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "turbo",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 65.8974358974359,
+      "R@5": 84.1025641025641,
+      "R@10": 89.48717948717949
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "turbo",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 63.84615384615384,
+      "R@5": 83.84615384615385,
+      "R@10": 88.97435897435896
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "turbo",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 17.559943582510577,
+      "R@5": 29.689703808180536,
+      "R@10": 36.741889985895625
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "turbo",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 17.63046544428773,
+      "R@5": 29.26657263751763,
+      "R@10": 36.24823695345557
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "turbo",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 17.63046544428773,
+      "R@5": 29.196050775740478,
+      "R@10": 35.472496473906915
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "turbo",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 62.55506607929515,
+      "R@5": 81.85022026431719,
+      "R@10": 87.40088105726872
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "turbo",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 63.7885462555066,
+      "R@5": 81.1453744493392,
+      "R@10": 86.51982378854626
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "turbo",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 62.99559471365639,
+      "R@5": 82.11453744493392,
+      "R@10": 88.54625550660793
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "turbo",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 77.78904665314401,
+      "R@5": 90.46653144016227,
+      "R@10": 92.59634888438134
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "turbo",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.06490872210954,
+      "R@5": 89.55375253549695,
+      "R@10": 92.39350912778905
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "turbo",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.97768762677485,
+      "R@5": 89.55375253549695,
+      "R@10": 92.0892494929006
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 27.247849882720875,
+      "R@5": 43.66692728694292,
+      "R@10": 51.72009382329945
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 28.029710711493355,
+      "R@5": 46.16888193901485,
+      "R@10": 53.987490226739645
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 26.426896012509772,
+      "R@5": 42.37685691946834,
+      "R@10": 50.820953870211106
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 55.64102564102564,
+      "R@5": 77.17948717948718,
+      "R@10": 84.61538461538461
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 56.92307692307692,
+      "R@5": 80.0,
+      "R@10": 85.12820512820512
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 55.12820512820513,
+      "R@5": 78.71794871794872,
+      "R@10": 84.1025641025641
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 13.610719322990128,
+      "R@5": 21.50916784203103,
+      "R@10": 25.24682651622003
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 12.200282087447109,
+      "R@5": 18.54724964739069,
+      "R@10": 21.861777150916783
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 13.540197461212976,
+      "R@5": 20.59238363892807,
+      "R@10": 24.04795486600846
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 50.7488986784141,
+      "R@5": 71.71806167400881,
+      "R@10": 77.79735682819383
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 51.45374449339207,
+      "R@5": 71.62995594713657,
+      "R@10": 77.26872246696036
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 51.27753303964758,
+      "R@5": 71.98237885462555,
+      "R@10": 78.14977973568283
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.57200811359026,
+      "R@5": 87.2210953346856,
+      "R@10": 90.06085192697769
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 74.34077079107504,
+      "R@5": 87.32251521298174,
+      "R@10": 90.36511156186613
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 75.9634888438134,
+      "R@5": 87.2210953346856,
+      "R@10": 90.56795131845841
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 31.157154026583267,
+      "R@5": 50.11727912431587,
+      "R@10": 58.24863174354965
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 30.33620015637217,
+      "R@5": 50.39093041438624,
+      "R@10": 56.99765441751369
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 30.297107114933542,
+      "R@5": 48.51446442533229,
+      "R@10": 55.90304925723222
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 56.92307692307692,
+      "R@5": 77.43589743589745,
+      "R@10": 84.1025641025641
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 53.07692307692308,
+      "R@5": 77.94871794871796,
+      "R@10": 83.58974358974359
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 56.41025641025641,
+      "R@5": 75.64102564102564,
+      "R@10": 81.28205128205128
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.66854724964739,
+      "R@5": 24.188998589562765,
+      "R@10": 29.196050775740478
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.950634696755994,
+      "R@5": 23.413258110014105,
+      "R@10": 28.067700987306065
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.527503526093088,
+      "R@5": 22.496473906911145,
+      "R@10": 27.785613540197463
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 53.74449339207048,
+      "R@5": 73.3920704845815,
+      "R@10": 79.55947136563877
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 53.65638766519824,
+      "R@5": 74.27312775330397,
+      "R@10": 81.4977973568282
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 54.713656387665196,
+      "R@5": 74.36123348017621,
+      "R@10": 81.40969162995594
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ip2p",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.8762677484787,
+      "R@5": 87.82961460446246,
+      "R@10": 90.56795131845841
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ip2p",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 75.5578093306288,
+      "R@5": 88.13387423935092,
+      "R@10": 91.17647058823529
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ip2p",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.06490872210954,
+      "R@5": 86.81541582150102,
+      "R@10": 89.95943204868155
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "qwen",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 27.834245504300238,
+      "R@5": 44.253322908522286,
+      "R@10": 50.977326035965596
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "qwen",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 25.76231430805317,
+      "R@5": 39.91399530883503,
+      "R@10": 47.18530101641908
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "qwen",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 28.146989835809226,
+      "R@5": 44.292415949960905,
+      "R@10": 52.22830336200156
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "qwen",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 51.02564102564102,
+      "R@5": 75.38461538461539,
+      "R@10": 81.53846153846153
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "qwen",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 52.05128205128206,
+      "R@5": 76.15384615384615,
+      "R@10": 81.7948717948718
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "qwen",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 52.56410256410257,
+      "R@5": 76.92307692307693,
+      "R@10": 83.58974358974359
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "qwen",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 12.834978843441466,
+      "R@5": 21.861777150916783,
+      "R@10": 26.375176304654442
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "qwen",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 13.469675599435826,
+      "R@5": 21.861777150916783,
+      "R@10": 27.009873060648804
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "qwen",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 12.834978843441466,
+      "R@5": 21.156558533145276,
+      "R@10": 25.811001410437235
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "qwen",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 53.56828193832599,
+      "R@5": 74.18502202643171,
+      "R@10": 79.64757709251101
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "qwen",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 50.13215859030837,
+      "R@5": 70.39647577092512,
+      "R@10": 77.1806167400881
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "qwen",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 54.53744493392071,
+      "R@5": 74.44933920704845,
+      "R@10": 80.52863436123347
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "qwen",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.77484787018255,
+      "R@5": 87.93103448275862,
+      "R@10": 90.973630831643
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "qwen",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 75.7606490872211,
+      "R@5": 88.03245436105477,
+      "R@10": 91.07505070993915
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "qwen",
+    "seed": 2,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 75.15212981744422,
+      "R@5": 88.03245436105477,
+      "R@10": 91.07505070993915
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "qwen",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 32.056293979671615,
+      "R@5": 49.921813917122755,
+      "R@10": 57.74042220484754
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "qwen",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 32.09538702111024,
+      "R@5": 49.569976544175134,
+      "R@10": 56.95856137607505
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "qwen",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 33.38545738858483,
+      "R@5": 51.83737294761532,
+      "R@10": 58.83502736512901
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "qwen",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 59.23076923076923,
+      "R@5": 81.02564102564102,
+      "R@10": 85.8974358974359
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "qwen",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 60.0,
+      "R@5": 81.02564102564102,
+      "R@10": 87.43589743589743
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "qwen",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 61.02564102564103,
+      "R@5": 83.58974358974359,
+      "R@10": 88.46153846153845
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "qwen",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 17.418899858956276,
+      "R@5": 30.6064880112835,
+      "R@10": 36.88293370944993
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "qwen",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 15.30324400564175,
+      "R@5": 24.541607898448518,
+      "R@10": 31.31170662905501
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "qwen",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 16.431593794076164,
+      "R@5": 27.291960507757405,
+      "R@10": 32.722143864598024
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "qwen",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 58.23788546255506,
+      "R@5": 76.91629955947137,
+      "R@10": 83.34801762114537
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "qwen",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 55.682819383259904,
+      "R@5": 74.7136563876652,
+      "R@10": 80.70484581497797
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "qwen",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 57.53303964757709,
+      "R@5": 76.12334801762115,
+      "R@10": 81.93832599118943
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "qwen",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.57200811359026,
+      "R@5": 89.55375253549695,
+      "R@10": 92.49492900608519
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "qwen",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.77484787018255,
+      "R@5": 89.95943204868155,
+      "R@10": 92.59634888438134
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "qwen",
+    "seed": 2,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.57200811359026,
+      "R@5": 88.43813387423936,
+      "R@10": 91.27789046653145
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "aria",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 28.96794370602033,
+      "R@5": 45.23064894448788,
+      "R@10": 52.853792025019544
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "aria",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 28.928850664581706,
+      "R@5": 45.973416731821736,
+      "R@10": 53.94839718530101
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "aria",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 52.05128205128206,
+      "R@5": 74.1025641025641,
+      "R@10": 80.76923076923077
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "aria",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 53.07692307692308,
+      "R@5": 74.87179487179488,
+      "R@10": 81.53846153846153
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "aria",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 13.540197461212976,
+      "R@5": 23.06064880112835,
+      "R@10": 27.009873060648804
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "aria",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 13.117066290550069,
+      "R@5": 21.086036671368124,
+      "R@10": 25.458392101551482
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "aria",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 49.867841409691636,
+      "R@5": 71.18942731277534,
+      "R@10": 78.14977973568283
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "aria",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 49.51541850220264,
+      "R@5": 71.62995594713657,
+      "R@10": 78.6784140969163
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "aria",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 76.26774847870182,
+      "R@5": 87.62677484787018,
+      "R@10": 90.87221095334685
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "aria",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 75.9634888438134,
+      "R@5": 88.64097363083164,
+      "R@10": 91.98782961460446
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "aria",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 30.80531665363565,
+      "R@5": 48.04534792806881,
+      "R@10": 55.5512118842846
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "aria",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 30.883502736512902,
+      "R@5": 49.257232212666146,
+      "R@10": 56.45035183737295
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "aria",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 56.15384615384615,
+      "R@5": 77.43589743589745,
+      "R@10": 83.33333333333334
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "aria",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 56.666666666666664,
+      "R@5": 76.66666666666667,
+      "R@10": 82.82051282051283
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "aria",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.880112834978842,
+      "R@5": 24.400564174894217,
+      "R@10": 29.12552891396333
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "aria",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.104372355430183,
+      "R@5": 22.778561354019747,
+      "R@10": 27.57404795486601
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "aria",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 54.008810572687224,
+      "R@5": 74.53744493392071,
+      "R@10": 80.88105726872247
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "aria",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 48.28193832599119,
+      "R@5": 69.86784140969164,
+      "R@10": 77.1806167400881
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "aria",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 75.86206896551724,
+      "R@5": 89.24949290060852,
+      "R@10": 92.2920892494929
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "aria",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 77.28194726166329,
+      "R@5": 88.7423935091278,
+      "R@10": 92.0892494929006
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ariab",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 28.498827208756843,
+      "R@5": 46.95074276778733,
+      "R@10": 54.4175136825645
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ariab",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 30.609851446442534,
+      "R@5": 48.866301798279906,
+      "R@10": 56.56763096168882
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ariab",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 53.07692307692308,
+      "R@5": 74.35897435897436,
+      "R@10": 80.76923076923077
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ariab",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 53.84615384615385,
+      "R@5": 74.61538461538461,
+      "R@10": 81.53846153846153
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ariab",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.245416078984485,
+      "R@5": 22.566995768688294,
+      "R@10": 27.291960507757405
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ariab",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.104372355430183,
+      "R@5": 22.566995768688294,
+      "R@10": 26.868829337094503
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ariab",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 58.23788546255506,
+      "R@5": 76.12334801762115,
+      "R@10": 83.34801762114537
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ariab",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 57.885462555066084,
+      "R@5": 77.62114537444934,
+      "R@10": 85.46255506607929
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ariab",
+    "seed": 0,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 77.58620689655173,
+      "R@5": 90.26369168356997,
+      "R@10": 93.00202839756592
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ariab",
+    "seed": 1,
+    "img": null,
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 78.29614604462475,
+      "R@5": 89.95943204868155,
+      "R@10": 93.00202839756592
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ariab",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 31.23534010946052,
+      "R@5": 50.430023455824866,
+      "R@10": 57.818608287724786
+    }
+  },
+  {
+    "test_site": "bodleian-library",
+    "arm": "ariab",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 30.883502736512902,
+      "R@5": 48.866301798279906,
+      "R@10": 56.763096168881944
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ariab",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 56.666666666666664,
+      "R@5": 77.43589743589745,
+      "R@10": 82.82051282051283
+    }
+  },
+  {
+    "test_site": "hb-allen-centre",
+    "arm": "ariab",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 54.61538461538461,
+      "R@5": 78.2051282051282,
+      "R@10": 82.82051282051283
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ariab",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.598025387870239,
+      "R@5": 23.554301833568406,
+      "R@10": 29.619181946403383
+    }
+  },
+  {
+    "test_site": "keble-college",
+    "arm": "ariab",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 14.809590973201692,
+      "R@5": 22.9901269393512,
+      "R@10": 27.50352609308886
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ariab",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 59.647577092511014,
+      "R@5": 78.23788546255507,
+      "R@10": 84.49339207048459
+    }
+  },
+  {
+    "test_site": "observatory-quarter",
+    "arm": "ariab",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 58.14977973568281,
+      "R@5": 77.62114537444934,
+      "R@10": 84.22907488986783
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ariab",
+    "seed": 0,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 77.99188640973631,
+      "R@5": 90.56795131845841,
+      "R@10": 93.4077079107505
+    }
+  },
+  {
+    "test_site": "oxford-robotics-institute",
+    "arm": "ariab",
+    "seed": 1,
+    "img": "img",
+    "twin_key": "twin",
+    "no_own_source": false,
+    "iters": 1500,
+    "P": 32,
+    "K": 4,
+    "res": 322,
+    "lr": 1e-05,
+    "n_blocks": 4,
+    "query_night": {
+      "R@1": 77.68762677484787,
+      "R@5": 89.75659229208925,
+      "R@10": 92.49492900608519
+    }
+  }
+]

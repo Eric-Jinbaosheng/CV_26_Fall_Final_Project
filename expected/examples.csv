@@ -1,0 +1,7 @@
+case,site,variant,rank,top1_m,top1_deg,pattern_count
+case_02,oxford-robotics-institute,real,1,4.408941459875029,19.826091260362006,52
+case_02,oxford-robotics-institute,cyclegan,3,0.24781786498937922,35.02586843582839,52
+case_02,oxford-robotics-institute,ip2p,2,0.24781786498937922,35.02586843582839,52
+case_03,observatory-quarter,real,12,50.11231668228715,66.54523265375748,490
+case_03,observatory-quarter,cyclegan,1,2.0671015118104683,7.033376863006673,490
+case_03,observatory-quarter,ip2p,1,3.486808432138059,5.399057579276539,490
