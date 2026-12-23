@@ -67,8 +67,6 @@ The full image pipeline requires Oxford Day-and-Night data under `data/odn/aria`
 
 ## Project timeline
 
-The following 20 commits were reconstructed from team records.
-
 | Batch | Date | Author | Topic |
 | ---: | --- | --- | --- |
 | 01 | 2026-11-02 | <a href="https://github.com/Jaasssoooonnnnn"><img src="https://avatars.githubusercontent.com/u/176039635?v=4&amp;s=48" alt="Qisheng Zhou" width="24" height="24"></a> [Qisheng Zhou](https://github.com/Jaasssoooonnnnn) | Recover the research proposal and project scope |
